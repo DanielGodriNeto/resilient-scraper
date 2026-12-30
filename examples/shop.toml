@@ -1,0 +1,26 @@
+name = "Demo Field Gear"
+url = "https://demo-shop.example/catalog"
+item = "li.product"
+min_items = 4
+max_drop_ratio = 0.5
+unique_by = "sku"
+decimal_sep = "."
+
+[[fields]]
+name = "name"
+selector = "h3.name"
+type = "text"
+required = true
+key = true
+
+[[fields]]
+name = "price"
+selector = "span.price"
+type = "currency"
+required = true
+
+[[fields]]
+name = "sku"
+selector = "span.sku"
+type = "text"
+required = true
